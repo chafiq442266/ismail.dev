@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Articles - EduWiki</title>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="style.css" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary": "#4b5c92",
+                        "on-tertiary-container": "#ffd4c5",
+                        "secondary-fixed": "#dbe1ff",
+                        "on-tertiary-fixed": "#380d00",
+                        "surface": "#f7f9fb",
+                        "on-secondary-container": "#3d4e84",
+                        "primary-fixed": "#dbe1ff",
+                        "on-primary-container": "#d4dcff",
+                        "inverse-primary": "#b5c4ff",
+                        "outline-variant": "#c3c5d7",
+                        "outline": "#737686",
+                        "on-primary-fixed-variant": "#003dab",
+                        "surface-container-low": "#f2f4f6",
+                        "on-background": "#191c1e",
+                        "primary-fixed-dim": "#b5c4ff",
+                        "surface-container": "#eceef0",
+                        "tertiary-fixed-dim": "#ffb59a",
+                        "secondary-fixed-dim": "#b5c4ff",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary-fixed-variant": "#334479",
+                        "on-error": "#ffffff",
+                        "primary-container": "#1a56db",
+                        "on-primary-fixed": "#00174d",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-dim": "#d8dadc",
+                        "tertiary-container": "#ad3b00",
+                        "background": "#f7f9fb",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#802a00",
+                        "on-secondary-fixed": "#01174b",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "inverse-surface": "#2d3133",
+                        "secondary-container": "#b1c2ff",
+                        "tertiary-fixed": "#ffdbcf",
+                        "surface-variant": "#e0e3e5",
+                        "primary": "#003fb1",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-tint": "#1353d8",
+                        "surface-bright": "#f7f9fb",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#434654",
+                        "tertiary": "#852b00"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 bg-surface-container-low dark:bg-slate-800">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto w-full">
+        <div class="text-2xl font-bold font-headline text-on-surface dark:text-white">EduWiki</div>
+        <div class="hidden md:flex items-center gap-8">
+            <a class="font-headline font-semibold text-sm tracking-tight text-on-surface dark:text-slate-300 opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300" href="index.html">Accueil</a>
+            <a class="font-headline font-semibold text-sm tracking-tight text-primary dark:text-blue-400 relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-primary" href="articles.html">Articles</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors cursor-pointer">search</button>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <!-- Page Header -->
+    <section class="bg-surface-container-low py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-8">
+            <h1 class="font-headline text-4xl md:text-5xl font-bold text-on-surface mb-4">Tous nos articles</h1>
+            <p class="text-on-surface-variant text-lg max-w-2xl">
+                Explorez notre collection complète d'articles sur l'innovation technologique, classés par thème pour vous faciliter la navigation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="py-24 max-w-7xl mx-auto px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Article Card 1 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                <div class="relative overflow-hidden h-48">
+                    <img alt="La Convergence des Données" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/La Convergence des Données.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block text-primary text-xs font-bold font-label mb-3 tracking-widest uppercase">Big Data</span>
+                    <h3 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">
+                        La Convergence des Données
+                    </h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Comment les flux massifs d'informations transforment la prise de décision en entreprise et la recherche scientifique moderne.
+                    </p>
+                    <a href="article-detail.html" class="text-primary font-bold flex items-center gap-2 group/link">
+                        Lire plus
+                        <span class="material-symbols-outlined text-base transition-transform group-hover/link:translate-x-2">arrow_right_alt</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Article Card 2 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                <div class="relative overflow-hidden h-48">
+                    <img alt="Intelligence Artificielle Générative" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/Intelligence Artificielle Générative.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block text-tertiary text-xs font-bold font-label mb-3 tracking-widest uppercase">Intelligence Artificielle</span>
+                    <h3 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">
+                        Intelligence Artificielle Générative
+                    </h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Des réseaux neuronaux aux modèles de langage de nouvelle génération, comprendre comment l'IA révolutionne chaque secteur.
+                    </p>
+                    <a href="article-detail.html" class="text-primary font-bold flex items-center gap-2 group/link">
+                        Lire plus
+                        <span class="material-symbols-outlined text-base transition-transform group-hover/link:translate-x-2">arrow_right_alt</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Article Card 3 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                <div class="relative overflow-hidden h-48">
+                    <img alt="Blockchain et Crypto-Monnaies" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/Blockchain et Crypto-Monnaies.jpeg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block text-secondary text-xs font-bold font-label mb-3 tracking-widest uppercase">Web 3.0</span>
+                    <h3 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">
+                        Blockchain et Crypto-Monnaies
+                    </h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Explorez la décentralisation, les contrats intelligents et la nouvelle économie du Web 3.0 qui se dessine.
+                    </p>
+                    <a href="article-detail.html" class="text-primary font-bold flex items-center gap-2 group/link">
+                        Lire plus
+                        <span class="material-symbols-outlined text-base transition-transform group-hover/link:translate-x-2">arrow_right_alt</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Article Card 4 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                <div class="relative overflow-hidden h-48">
+                    <img alt="Énergie Renouvelable et Architecture Verte" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/Énergie Renouvelable et Architecture Verte.webp" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block text-on-surface-variant text-xs font-bold font-label mb-3 tracking-widest uppercase">Tech Durable</span>
+                    <h3 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">
+                        Énergie Renouvelable et Architecture Verte
+                    </h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Comment la technologie peut servir la planète : énergies vertes, éco-conception et infrastructure durable.
+                    </p>
+                    <a href="article-detail.html" class="text-primary font-bold flex items-center gap-2 group/link">
+                        Lire plus
+                        <span class="material-symbols-outlined text-base transition-transform group-hover/link:translate-x-2">arrow_right_alt</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Article Card 5 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                <div class="relative overflow-hidden h-48">
+                    <img alt="Sécurité Informatique et Cybersécurité" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/Sécurité Informatique et Cybersécurité.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block text-primary text-xs font-bold font-label mb-3 tracking-widest uppercase">Sécurité</span>
+                    <h3 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">
+                        Sécurité Informatique et Cybersécurité
+                    </h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Protéger les données : standards de sécurité, menaces actuelles et bonnes pratiques dans l'ère numérique.
+                    </p>
+                    <a href="article-detail.html" class="text-primary font-bold flex items-center gap-2 group/link">
+                        Lire plus
+                        <span class="material-symbols-outlined text-base transition-transform group-hover/link:translate-x-2">arrow_right_alt</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Article Card 6 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                <div class="relative overflow-hidden h-48">
+                    <img alt="Internet des Objets (IoT)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/Internet des Objets (IoT).png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <span class="inline-block text-secondary text-xs font-bold font-label mb-3 tracking-widest uppercase">Connectivité</span>
+                    <h3 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">
+                        Internet des Objets (IoT)
+                    </h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Découvrez comment les appareils connectés transforment nos maisons, villes et industries en écosystèmes intelligents.
+                    </p>
+                    <a href="article-detail.html" class="text-primary font-bold flex items-center gap-2 group/link">
+                        Lire plus
+                        <span class="material-symbols-outlined text-base transition-transform group-hover/link:translate-x-2">arrow_right_alt</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="bg-surface-container-low py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-8 text-center">
+            <h2 class="font-headline text-3xl md:text-4xl font-bold text-on-surface mb-6">
+                Restez informé des dernières innovations
+            </h2>
+            <p class="text-on-surface-variant text-lg mb-8 max-w-2xl mx-auto">
+                Abonnez-vous à notre newsletter pour recevoir une sélection curatée des meilleures articles technologiques.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                <input 
+                    type="email" 
+                    placeholder="Votre email" 
+                    class="flex-1 px-4 py-3 rounded-lg bg-surface-container-lowest border border-outline-variant/30 focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all"
+                />
+                <button class="hero-gradient text-white px-6 py-3 rounded-lg font-headline font-bold hover:shadow-lg transition-all duration-300">
+                    S'abonner
+                </button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="mt-20 bg-surface-container-low dark:bg-slate-800/50">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 md:px-12 py-16 max-w-7xl mx-auto font-body text-sm leading-relaxed">
+        <div class="space-y-6">
+            <div class="font-headline font-bold text-lg text-on-surface dark:text-white">EduWiki</div>
+            <p class="text-on-surface dark:text-slate-400 opacity-80 max-w-xs">
+                © 2024 EduWiki. L'excellence académique à portée de clic. Plateforme de documentation technologique collaborative et vérifiée.
+            </p>
+        </div>
+        <div class="grid grid-cols-2 gap-8">
+            <div class="flex flex-col gap-4">
+                <h5 class="font-bold text-primary">Ressources</h5>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">À propos</a>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">Mentions légales</a>
+            </div>
+            <div class="flex flex-col gap-4">
+                <h5 class="font-bold text-primary">Support</h5>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">Aide</a>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">Contact</a>
+            </div>
+        </div>
+        <div class="space-y-6">
+            <h5 class="font-bold text-primary">Newsletter</h5>
+            <p class="text-xs opacity-70">Recevez un résumé des dernières évolutions chaque lundi matin.</p>
+            <div class="flex gap-2">
+                <input class="bg-surface-container-lowest border-none rounded px-4 py-2 text-xs w-full focus:ring-2 focus:ring-primary/20" placeholder="Votre email" type="email"/>
+                <button class="bg-primary text-white p-2 rounded material-symbols-outlined hover:bg-primary-container transition-colors">send</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

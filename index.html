@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>EduWiki - L'Évolution Technologique</title>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="style.css" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary": "#4b5c92",
+                        "on-tertiary-container": "#ffd4c5",
+                        "secondary-fixed": "#dbe1ff",
+                        "on-tertiary-fixed": "#380d00",
+                        "surface": "#f7f9fb",
+                        "on-secondary-container": "#3d4e84",
+                        "primary-fixed": "#dbe1ff",
+                        "on-primary-container": "#d4dcff",
+                        "inverse-primary": "#b5c4ff",
+                        "outline-variant": "#c3c5d7",
+                        "outline": "#737686",
+                        "on-primary-fixed-variant": "#003dab",
+                        "surface-container-low": "#f2f4f6",
+                        "on-background": "#191c1e",
+                        "primary-fixed-dim": "#b5c4ff",
+                        "surface-container": "#eceef0",
+                        "tertiary-fixed-dim": "#ffb59a",
+                        "secondary-fixed-dim": "#b5c4ff",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary-fixed-variant": "#334479",
+                        "on-error": "#ffffff",
+                        "primary-container": "#1a56db",
+                        "on-primary-fixed": "#00174d",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-dim": "#d8dadc",
+                        "tertiary-container": "#ad3b00",
+                        "background": "#f7f9fb",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#802a00",
+                        "on-secondary-fixed": "#01174b",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "inverse-surface": "#2d3133",
+                        "secondary-container": "#b1c2ff",
+                        "tertiary-fixed": "#ffdbcf",
+                        "surface-variant": "#e0e3e5",
+                        "primary": "#003fb1",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-tint": "#1353d8",
+                        "surface-bright": "#f7f9fb",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#434654",
+                        "tertiary": "#852b00"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 bg-surface-container-low dark:bg-slate-800">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto w-full">
+        <div class="text-2xl font-bold font-headline text-on-surface dark:text-white">EduWiki</div>
+        <div class="hidden md:flex items-center gap-8">
+            <a class="font-headline font-semibold text-sm tracking-tight text-primary dark:text-blue-400 relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-primary" href="index.html">Accueil</a>
+            <a class="font-headline font-semibold text-sm tracking-tight text-on-surface dark:text-slate-300 opacity-70 hover:opacity-100 hover:text-primary transition-all duration-300" href="articles.html">Articles</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors cursor-pointer">search</button>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <!-- Hero Section -->
+    <section class="relative pt-16 pb-24 md:pt-24 md:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 z-10">
+                <span class="inline-block py-1 px-3 rounded-full bg-primary/10 text-primary font-label text-xs font-semibold mb-6 tracking-wider">TECHNOLOGIE & FUTUR</span>
+                <h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-[1.1] mb-8 tracking-tight">
+                    L'Évolution Technologique
+                </h1>
+                <p class="text-on-surface-variant text-lg md:text-xl leading-relaxed mb-10 max-w-xl">
+                    Explorez les frontières de l'innovation. EduWiki vous propose une immersion structurée dans les avancées qui redéfinissent notre monde, de l'intelligence artificielle à la conquête spatiale.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="articles.html" class="hero-gradient text-white px-8 py-4 rounded-lg font-headline font-bold text-base shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 text-center">
+                        Découvrir les articles
+                    </a>
+                    <button class="flex items-center justify-center gap-2 px-8 py-4 rounded-lg border border-outline-variant/30 font-headline font-bold text-base text-primary hover:bg-primary/5 transition-all">
+                        Voir le manifeste
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+            <div class="lg:col-span-6 relative">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl transform lg:rotate-2 hover:rotate-0 transition-transform duration-500">
+                    <img alt="Technologie Moderne" class="w-full h-[500px] object-cover" src="images/La Convergence des Données.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+                </div>
+                <!-- Accent Element -->
+                <div class="absolute -bottom-6 -left-6 glass-effect p-6 rounded-xl shadow-xl hidden md:block">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-tertiary flex items-center justify-center text-white">
+                            <span class="material-symbols-outlined">menu_book</span>
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold font-headline">250+ Articles</div>
+                            <div class="text-xs text-on-surface-variant">Mis à jour quotidiennement</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="bg-surface-container-low py-24 md:py-32">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-16 items-start">
+                <div class="lg:col-span-1">
+                    <div class="w-16 h-1 bg-tertiary mb-8"></div>
+                    <h2 class="font-headline text-3xl font-bold text-on-surface mb-6">Comprendre le monde de demain</h2>
+                    <p class="text-on-surface-variant font-body leading-relaxed">
+                        Nous ne nous contentons pas de lister des faits. Nous analysons les impacts, les enjeux éthiques et les trajectoires futures de l'innovation globale.
+                    </p>
+                </div>
+                <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Bento Style Cards -->
+                    <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-l-4 border-primary hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-4">memory</span>
+                        <h3 class="font-headline font-bold text-xl mb-3">Hardware & Circuits</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Plongez au cœur des machines. Comprenez comment la miniaturisation des semi-conducteurs repousse les limites de la puissance de calcul.
+                        </p>
+                    </div>
+                    <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-l-4 border-tertiary hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-tertiary text-3xl mb-4">psychology</span>
+                        <h3 class="font-headline font-bold text-xl mb-3">Intelligence Artificielle</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Des réseaux neuronaux aux modèles de langage, découvrez comment les algorithmes apprennent à imiter le raisonnement humain.
+                        </p>
+                    </div>
+                    <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-l-4 border-secondary hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-secondary text-3xl mb-4">language</span>
+                        <h3 class="font-headline font-bold text-xl mb-3">Web 3.0 & Réseaux</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            L'internet du futur se construit aujourd'hui. Explorez la décentralisation, la blockchain et la nouvelle connectivité mondiale.
+                        </p>
+                    </div>
+                    <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-l-4 border-on-surface-variant hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-on-surface-variant text-3xl mb-4">eco</span>
+                        <h3 class="font-headline font-bold text-xl mb-3">Tech Durable</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Comment l'innovation peut-elle servir la planète ? Dossiers complets sur les énergies renouvelables et l'éco-conception logicielle.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article (Asymmetric Layout) -->
+    <section class="py-24 max-w-7xl mx-auto px-8">
+        <div class="bg-surface-container-lowest rounded-2xl overflow-hidden flex flex-col md:flex-row items-stretch shadow-sm">
+            <div class="md:w-1/2">
+                <img alt="Données Globales" class="w-full h-full object-cover min-h-[400px]" src="images/La Convergence des Données.jpg" />
+            </div>
+            <div class="md:w-1/2 p-12 flex flex-col justify-center">
+                <h4 class="font-label text-primary font-bold text-sm tracking-widest mb-4 uppercase">À LA UNE</h4>
+                <h2 class="font-headline text-4xl font-bold mb-6 text-on-surface">La Convergence des Données</h2>
+                <p class="text-on-surface-variant mb-8 leading-relaxed">
+                    L'explosion du Big Data transforme radicalement la prise de décision en entreprise et dans la recherche scientifique. Notre article de fond explore comment les flux massifs d'informations deviennent le nouveau pétrole du 21ème siècle.
+                </p>
+                <a class="text-primary font-bold flex items-center gap-2 group w-fit" href="article-detail.html">
+                    Lire l'article complet
+                    <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_right_alt</span>
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="mt-20 bg-surface-container-low dark:bg-slate-800/50">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 md:px-12 py-16 max-w-7xl mx-auto font-body text-sm leading-relaxed">
+        <div class="space-y-6">
+            <div class="font-headline font-bold text-lg text-on-surface dark:text-white">EduWiki</div>
+            <p class="text-on-surface dark:text-slate-400 opacity-80 max-w-xs">
+                © 2024 EduWiki. L'excellence académique à portée de clic. Plateforme de documentation technologique collaborative et vérifiée.
+            </p>
+        </div>
+        <div class="grid grid-cols-2 gap-8">
+            <div class="flex flex-col gap-4">
+                <h5 class="font-bold text-primary">Ressources</h5>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">À propos</a>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">Mentions légales</a>
+            </div>
+            <div class="flex flex-col gap-4">
+                <h5 class="font-bold text-primary">Support</h5>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">Aide</a>
+                <a class="text-on-surface dark:text-slate-400 opacity-80 hover:underline hover:text-primary transition-colors" href="#">Contact</a>
+            </div>
+        </div>
+        <div class="space-y-6">
+            <h5 class="font-bold text-primary">Newsletter</h5>
+            <p class="text-xs opacity-70">Recevez un résumé des dernières évolutions chaque lundi matin.</p>
+            <div class="flex gap-2">
+                <input class="bg-surface-container-lowest border-none rounded px-4 py-2 text-xs w-full focus:ring-2 focus:ring-primary/20" placeholder="Votre email" type="email"/>
+                <button class="bg-primary text-white p-2 rounded material-symbols-outlined hover:bg-primary-container transition-colors">send</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
